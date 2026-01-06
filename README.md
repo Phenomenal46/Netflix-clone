@@ -1,4 +1,4 @@
-# Netflix-clone  ![WIP](https://img.shields.io/badge/status-WIP-yellow) ![HTML](https://img.shields.io/badge/Tech-HTML-red)![CSS](https://img.shields.io/badge/CSS-blue)
+# Netflix-Home Page clone  ![WIP](https://img.shields.io/badge/status-WIP-yellow) ![HTML](https://img.shields.io/badge/Tech-HTML-red)![CSS](https://img.shields.io/badge/CSS-blue)
 
 **Simple Netflix-style front-end (HTML & CSS only).**  
 Work in progress — **Responsive login page** implemented.
